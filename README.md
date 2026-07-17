@@ -211,5 +211,4 @@ E-Commerce-Sales-Analytics-Platform
 ---
 
 # Author
-
-Sakshi Bejagmwar
+Sathya Monika M
